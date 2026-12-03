@@ -1,0 +1,2 @@
+{ "name": "medflow", "version": "1.0.0", "private": true, "description": "MEDFLOW internal medicine ward management and I-PASS handover", "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.js --demo", "start:prod": "node server.js", "test": "node test/api.test.js && node test/ui.test.js" } }
